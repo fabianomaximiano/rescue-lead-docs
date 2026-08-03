@@ -173,12 +173,6 @@ Banco utilizado:
 SQLite
 ```
 
-Arquivo:
-
-```
-database/rescue_lead.db
-```
-
 Tabela principal:
 
 ```
@@ -200,38 +194,6 @@ Campos principais:
 * data_captura
 * horario_captura
 * status_contato
-
----
-
-# 🧾 Inicialização do Banco
-
-Para criar a estrutura do banco:
-
-```bash
-php scripts-php/init_db.php
-```
-
-Isso aplica automaticamente o:
-
-```
-database/schema.sql
-```
-
----
-
-# ▶️ Executando o Projeto
-
-Subir ambiente Docker:
-
-```bash
-docker compose up -d
-```
-
-Acessar interface:
-
-```
-http://localhost:8080
-```
 
 ---
 
